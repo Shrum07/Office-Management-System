@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar background">
+            <ul class="nav-list">
+                <div class="logo"><img src="logo.jpg" alt="LOGO"></div>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#projects" id="Projects">Projects</a></li>
+                <li><a href="#Services" id="Services">Services</a></li>
+                <li><a href="#Employees" id="Employees">Employees</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section class="background ">
+            <div class="main-section">
+                <div class="left-half">
+                    <div class="text">
+                        <p class="text-big">Welcome Aboard</p>
+                        <p class="text-small">Please Enter your Credentials below to proceed to Dashboard</p>
+                    </div>
+                    <div class="login">
+                        <form action="">
+                            <h1 class="login-text">Login</h1>
+                            <div class="input-box">
+                                <input type="text" id="Username" placeholder="Username" required>
+                                <div class="bx bxs-user">
+                                    <img src="bx-user.svg" alt="user">
+                                </div>
+                            </div>
+                            <div class="input-box">
+                                <input type="password" id="Password" placeholder="Password" required>
+                                <div class="bx bxs-lock">
+                                    <img src="bx-lock-alt.svg" alt="lock">
+                                </div>
+                            </div>
+                            <div class="remember-forgot">
+                                <label>
+                                    <input class="rememmber-me" type="checkbox">Remember Me
+                                </label>
+                                <a class="forgot-password" id="forgot-password" href="#">Forgot Password ?</a>
+                            </div>
+                            <button type="Submit" class="btn" id="login" onclick="func ()" value="L
+                            login">Login</button>
+                            <div class="register-link">
+                                <p>Don't have an account? <a href="#" id="register">Register</a></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="right-half">
+                    <img class="img-women" src="working women.webp" alt="">
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="background">
+        <p class="text-footer">
+            Copyright &copy; 2027 - All rights reserved
+        </p>
+    </footer>
+    <script src="script2.js"></script>
+</body>
+
+</html>

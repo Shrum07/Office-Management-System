@@ -1,0 +1,155 @@
+/* Universal reset for margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family: sans-serif;
+}
+
+/* Sticky header */
+header {
+    position: sticky;
+    top: 0px;
+}
+
+/* Navigation bar styles */
+.navbar {
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.background{
+    background: rgba(0, 0, 0,0.7) url('img_back.jpeg');
+    background-size: cover;
+}
+
+.height123{
+    height: 600px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.nav-list {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+}
+
+.nav-list li {
+    list-style: none;
+    padding: 15px 40px;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.nav-list li a:hover {
+    color: aqua;
+    border: 2px solid gray;
+    border-radius: 10px;
+    padding: 2px 5px;
+}
+
+.logo {
+    display: flex;
+    width: 20%;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img {
+    width: 33%;
+    border: 3px solid gray;
+    border-radius: 80px;
+}
+
+.rightnav {
+    width: 50%;
+    text-align: right;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+#Search {
+    padding: 5px;
+    font-size: 17px;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+/* Background for the task details page */
+.task-details {
+    background: rgba(0, 0, 0, 0.8) url('img_back.jpeg');
+    background-size: cover;
+    padding: 50px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 40px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Styling for task description and details */
+.task-details p {
+    font-size: 20px;
+    color: white;
+    margin: 15px 0;
+}
+
+.task-details strong {
+    font-weight: bold;
+}
+
+/* Back to Dashboard button */
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #444;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.back-btn:hover {
+    background-color: #666;
+    cursor: pointer;
+}
+
+
+.text-footer{
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: 20px;
+}
+
+/* Responsive design for mobile screens */
+@media (max-width: 768px) {
+    .task-details {
+        padding: 30px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .task-details p {
+        font-size: 16px;
+    }
+
+    .back-btn {
+        padding: 8px 15px;
+        font-size: 16px;
+    }
+}
